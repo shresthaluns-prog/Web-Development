@@ -1,0 +1,179 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+.container{
+    max-width: 1300px;
+    margin: auto;
+    padding: 15px ;
+    min-width: 400px;
+}
+
+.logo{
+    font-family: "Italianno", cursive ;
+    font-size: 36px;
+    color: #D83FB1;
+}
+
+header{
+    border-bottom: solid 1px #e0e0e0
+}
+
+header .container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+header nav a{
+    color: black;
+    font-family: "Inter", sans-serif;
+    font-size: 20px ;
+}
+
+header nav{
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.search{
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.search input{
+    border: none;
+    background: transparent;
+    outline: none;
+
+}
+.search-content{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 15px;
+}
+
+footer{
+    background-color: #e55cc37e;
+}
+
+footer .container{
+    display: flex;
+    flex-direction: row;
+    justify-content:space-between ;
+    align-items: center;
+    margin-top: 50px; 
+    flex-wrap: wrap;
+}
+    
+
+
+.footer-logo img{width: 120px;}
+
+.footer-section h3{
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: semi-bold;
+    margin-bottom: 15px;
+}
+
+.footer-section ul{
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li{
+    margin-bottom: 8px;
+}
+
+.footer-section ul li a{
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    color: black;
+}
+
+.social-icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 15px;
+    margin-top: 10px;
+}
+.social-icons{
+    font-size: 20px;
+    color: black;
+}
+
+.topic{
+    font-family: "Instrument Serif", serif;
+    font-size: 32px;
+    text-align: center;
+    font-weight: normal;
+    padding: 20px 0px;
+}
+
+@media (min-width: 0px) and (max-width: 500px) {
+    .topic{
+    font-family: "Instrument Serif", serif;
+    font-size: 24px;
+    text-align: center;
+    font-weight: normal;
+    padding: 20px 0px;
+    }
+    
+    .logo{
+    font-family: "Italianno", cursive ;
+    font-size: 32px;
+    color: #D83FB1;
+    }
+
+    header nav{
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    }
+
+    header nav a{
+    color: black;
+    font-family: "Inter", sans-serif;
+    font-size: 15px ;
+    }
+
+    .search{
+    display: flex;
+    align-items: center;
+    background: #f5f5f5;
+    padding: 3px 6px;
+    border-radius: 4px;
+    }
+
+    .footer-logo img{width: 70px;}
+    .footer-section h3{
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: semi-bold;
+    margin-bottom: 15px;
+    }
+
+    .footer-section ul li a{
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    color: black;
+    }
+}
